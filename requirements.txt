@@ -1,0 +1,21 @@
+# requirements.txt
+# AI-Assisted Video Quality Analysis and Adaptive Enhancement System
+# ─────────────────────────────────────────────────────────────────
+# Install with:  pip install -r requirements.txt
+#
+# All packages are CPU-only.  No GPU or deep-learning frameworks required.
+
+# Core computer vision
+opencv-python>=4.8.0
+
+# Numerical computing (required by OpenCV; explicit pin for stability)
+numpy>=1.24.0
+
+# Data analysis and CSV reporting
+pandas>=2.0.0
+
+# Graph generation
+matplotlib>=3.7.0
+
+# Progress display helper (optional – stdlib fallback used if absent)
+tqdm>=4.65.0

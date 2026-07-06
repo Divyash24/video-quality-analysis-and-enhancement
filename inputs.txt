@@ -1,0 +1,4 @@
+1
+C:\Projects\Motion Blur Restoration\input_videos\test.mp4
+y
+y
